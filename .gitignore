@@ -1,0 +1,19 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Raw datasets are too big for GitHub (kept on OneDrive)
+data/raw/
+*.shp
+*.shx
+*.dbf
+*.geojson
+*.xlsx
+
+# Papers and documents (kept on OneDrive)
+literature/
+*.pdf
+*.docx
+*.pptx

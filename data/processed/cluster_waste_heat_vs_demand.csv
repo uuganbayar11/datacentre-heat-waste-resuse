@@ -1,0 +1,6 @@
+nearest_cluster,demand_GWh,industrial_GWh,demand_excl_ind_GWh,n_small_areas,n_sites,waste_heat_low_GWh,waste_heat_high_GWh,heat_vs_demand
+Blanchardstown / Mulhuddart,338.4,169.9,168.5,96,26,478.9,1053.5,2.8
+Citywest / Tallaght,485.3,152.9,332.4,286,8,147.3,324.2,0.4
+Clondalkin / Ballymount,509.6,241.4,268.1,177,5,92.1,202.6,0.3
+Clonshaugh,263.4,64.4,199.1,166,13,239.4,526.8,1.2
+Grange Castle,225.1,119.9,105.2,108,36,663.1,1458.7,6.3
